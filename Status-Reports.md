@@ -4,6 +4,10 @@ This week was spent cleaning up older work that I was working on with Submitty. 
 
 ## Week of 2/28/22
 
+Started working on [Issue#7194](https://github.com/Submitty/Submitty/issues/7194). This deals with a mistake in the TA Grading page that has instructions on late submissions and how to roll them back. There was incorrect instructions on submissions and unexpected behaviors for Team assignments. 
+
+I worked on the issue and discussed some hiccups I encountered during stand-up. After clearing up the confusion, I created the Draft PR [#7703](https://github.com/Submitty/Submitty/pull/7703). Another semi-related PR was created that will make the TA grading page more readable for team assignments ([#7702](https://github.com/Submitty/Submitty/pull/7702))
+
 ## Week of 3/7/22
 
 Spring Break :)
