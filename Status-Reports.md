@@ -14,6 +14,8 @@ Spring Break :)
 
 ## Week of 3/14/22
 
+This week I have been working on the issue I discovered while working on other late day issues. This came up while discussing some ideas with Professor Cutler and the rest of the Submitty team. Issue [#7733](https://github.com/Submitty/Submitty/issues/7733). There have been a few hiccups while trying to work on this. The error checking has been a bit slow because of the way the gradeable submission code works.
+
 ## Week of 3/21/22
 
 ## Week of 3/28/22
