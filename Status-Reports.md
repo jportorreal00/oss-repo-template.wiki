@@ -18,6 +18,8 @@ This week I have been working on the issue I discovered while working on other l
 
 ## Week of 3/21/22
 
+I finally finished working on the Issue [#7733](https://github.com/Submitty/Submitty/issues/7733). After some testing and chatting with the team I made some changes that I am happy with. I created the PR [#7771](https://github.com/Submitty/Submitty/pull/7771). It is currently a draft PR as it relies on another PR that is waiting to be merged.
+
 ## Week of 3/28/22
 
 ## Week of 4/4/22
