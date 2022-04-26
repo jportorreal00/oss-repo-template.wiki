@@ -40,4 +40,4 @@ Also had covid :')
 
 Worked on reviewing my older PRs. I found some issues with my [late day triggers PR](https://github.com/Submitty/Submitty/pull/7338). The syntax for the SQL I write was no longer working. I had to change my triggers to use the keyword `PROCEDURE` instead of `FUNCTION`. I also had to correct my trigger functions to have conditional cases for any updates, inserts, and deletes. The NEW and OLD records were no longer guaranteed to exist.
 
-I also ended up revisiting [triggers test PR](https://github.com/Submitty/Submitty/pull/7671). Iwanted to make sure my triggers worked against my new changes and that I was able to capture some recordings and screenshots of the testcases running. 
+I also ended up revisiting [triggers test PR](https://github.com/Submitty/Submitty/pull/7671). I wanted to make sure my triggers worked against my new changes and that I was able to capture some recordings and screenshots of the testcases running. 
