@@ -22,6 +22,22 @@ I finally finished working on the Issue [#7733](https://github.com/Submitty/Subm
 
 ## Week of 3/28/22
 
+Did not get much done.
+
 ## Week of 4/4/22
 
+Entire week filled with trying to fix my local Submitty. My vagrant is not working, so I am trying to debug.
+
 ## Week of 4/11/22
+
+Found out the issue that caused my Submitty to break. The changes I made to my computer with WSL2 caused my VirtualBox to have trouble connecting to my local server through SSH. There was also an issue with the Windows Hypervisor Platform.
+
+I spent some time rebuilding my test course and example gradeables for some test cases I created for my PRs.
+
+Also had covid :')
+
+## Week of 4/18/22
+
+Worked on reviewing my older PRs. I found some issues with my [late day triggers PR](https://github.com/Submitty/Submitty/pull/7338). The syntax for the SQL I write was no longer working. I had to change my triggers to use the keyword `PROCEDURE` instead of `FUNCTION`. I also had to correct my trigger functions to have conditional cases for any updates, inserts, and deletes. The NEW and OLD records were no longer guaranteed to exist.
+
+I also ended up revisiting [triggers test PR](https://github.com/Submitty/Submitty/pull/7671). Iwanted to make sure my triggers worked against my new changes and that I was able to capture some recordings and screenshots of the testcases running. 
